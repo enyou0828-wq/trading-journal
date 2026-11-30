@@ -1,9 +1,9 @@
 {
-  "scan_date": "2026-11-27",
+  "scan_date": "2026-11-30",
   "twse_date": "2026-11-27",
-  "tpex_date": "2026-11-27",
-  "markets_in_sync": true,
-  "generated_at": "2026-11-27T08:28:33.680797+00:00",
+  "tpex_date": "2026-11-30",
+  "markets_in_sync": false,
+  "generated_at": "2026-11-30T20:29:21.117393+00:00",
   "sets": [
     {
       "key": "fast",
@@ -14,16 +14,16 @@
         "min_daily_change_pct": 5.0
       },
       "warmup": true,
-      "signal_count": 4,
+      "signal_count": 6,
       "signals": [
         {
-          "code": "5457",
-          "name": "宣德",
-          "close": 30.1,
-          "daily_change_pct": 5.99,
-          "volume_multiple": 8.0,
-          "volume": 19073508,
-          "industry": "電子零組件業",
+          "code": "6190",
+          "name": "萬泰科",
+          "close": 73.6,
+          "daily_change_pct": 8.24,
+          "volume_multiple": 5.53,
+          "volume": 23028377,
+          "industry": "通信網路業",
           "sub_group": null
         },
         {
@@ -37,6 +37,26 @@
           "sub_group": null
         },
         {
+          "code": "5457",
+          "name": "宣德",
+          "close": 31.65,
+          "daily_change_pct": 5.15,
+          "volume_multiple": 4.44,
+          "volume": 14710255,
+          "industry": "電子零組件業",
+          "sub_group": null
+        },
+        {
+          "code": "3491",
+          "name": "昇達科",
+          "close": 1625.0,
+          "daily_change_pct": 9.8,
+          "volume_multiple": 2.22,
+          "volume": 4372786,
+          "industry": "通信網路業",
+          "sub_group": "低軌衛星"
+        },
+        {
           "code": "2385",
           "name": "群光",
           "close": 101.0,
@@ -47,13 +67,13 @@
           "sub_group": null
         },
         {
-          "code": "6190",
-          "name": "萬泰科",
-          "close": 68.0,
-          "daily_change_pct": 9.85,
-          "volume_multiple": 2.09,
-          "volume": 8009872,
-          "industry": "通信網路業",
+          "code": "6596",
+          "name": "寬宏藝術",
+          "close": 102.0,
+          "daily_change_pct": 6.69,
+          "volume_multiple": 6.9,
+          "volume": 1133930,
+          "industry": "文化創意業",
           "sub_group": null
         }
       ]
@@ -68,16 +88,366 @@
         "min_avg_slope_pct": 3.0
       },
       "warmup": true,
-      "signal_count": 1,
+      "signal_count": 36,
       "signals": [
         {
-          "code": "7767",
-          "name": "仁大資訊",
-          "close": 58.0,
-          "daily_change_pct": 2.29,
+          "code": "3221",
+          "name": "台嘉碩",
+          "close": 39.6,
+          "daily_change_pct": 10.0,
           "volume_multiple": null,
-          "volume": 5617632,
-          "industry": "資訊服務業",
+          "volume": 11026906,
+          "industry": "通信網路業",
+          "sub_group": "石英元件·頻率控制元件"
+        },
+        {
+          "code": "3236",
+          "name": "千如",
+          "close": 35.2,
+          "daily_change_pct": 10.0,
+          "volume_multiple": null,
+          "volume": 2737533,
+          "industry": "電子零組件業",
+          "sub_group": null
+        },
+        {
+          "code": "6488",
+          "name": "環球晶",
+          "close": 562.0,
+          "daily_change_pct": 9.98,
+          "volume_multiple": null,
+          "volume": 6761131,
+          "industry": "半導體業",
+          "sub_group": "上游材料"
+        },
+        {
+          "code": "1569",
+          "name": "濱川",
+          "close": 81.7,
+          "daily_change_pct": 9.96,
+          "volume_multiple": null,
+          "volume": 1308739,
+          "industry": "電腦及週邊設備業",
+          "sub_group": null
+        },
+        {
+          "code": "6187",
+          "name": "萬潤",
+          "close": 762.0,
+          "daily_change_pct": 9.96,
+          "volume_multiple": null,
+          "volume": 2697047,
+          "industry": "半導體業",
+          "sub_group": null
+        },
+        {
+          "code": "3105",
+          "name": "穩懋",
+          "close": 488.5,
+          "daily_change_pct": 9.9,
+          "volume_multiple": null,
+          "volume": 26581008,
+          "industry": "半導體業",
+          "sub_group": "光通訊"
+        },
+        {
+          "code": "6727",
+          "name": "亞泰金屬",
+          "close": 283.0,
+          "daily_change_pct": 9.9,
+          "volume_multiple": null,
+          "volume": 1000948,
+          "industry": "電子零組件業",
+          "sub_group": null
+        },
+        {
+          "code": "8299",
+          "name": "群聯",
+          "close": 1735.0,
+          "daily_change_pct": 9.81,
+          "volume_multiple": null,
+          "volume": 5680641,
+          "industry": "半導體業",
+          "sub_group": "記憶體"
+        },
+        {
+          "code": "3491",
+          "name": "昇達科",
+          "close": 1625.0,
+          "daily_change_pct": 9.8,
+          "volume_multiple": null,
+          "volume": 4372786,
+          "industry": "通信網路業",
+          "sub_group": "低軌衛星"
+        },
+        {
+          "code": "5475",
+          "name": "德宏",
+          "close": 158.0,
+          "daily_change_pct": 9.72,
+          "volume_multiple": null,
+          "volume": 3310583,
+          "industry": "電子零組件業",
+          "sub_group": "板材上游"
+        },
+        {
+          "code": "3691",
+          "name": "碩禾",
+          "close": 125.0,
+          "daily_change_pct": 9.65,
+          "volume_multiple": null,
+          "volume": 5872898,
+          "industry": "光電業",
+          "sub_group": null
+        },
+        {
+          "code": "6290",
+          "name": "良維",
+          "close": 169.0,
+          "daily_change_pct": 9.03,
+          "volume_multiple": null,
+          "volume": 3074619,
+          "industry": "電子零組件業",
+          "sub_group": null
+        },
+        {
+          "code": "6182",
+          "name": "合晶",
+          "close": 69.0,
+          "daily_change_pct": 9.0,
+          "volume_multiple": null,
+          "volume": 30758751,
+          "industry": "半導體業",
+          "sub_group": "上游材料"
+        },
+        {
+          "code": "5328",
+          "name": "華容",
+          "close": 36.1,
+          "daily_change_pct": 8.73,
+          "volume_multiple": null,
+          "volume": 1404235,
+          "industry": "電子零組件業",
+          "sub_group": null
+        },
+        {
+          "code": "4931",
+          "name": "新盛力",
+          "close": 148.5,
+          "daily_change_pct": 8.39,
+          "volume_multiple": null,
+          "volume": 1501731,
+          "industry": "電腦及週邊設備業",
+          "sub_group": "電源／電池／連接"
+        },
+        {
+          "code": "5289",
+          "name": "宜鼎",
+          "close": 849.0,
+          "daily_change_pct": 8.29,
+          "volume_multiple": null,
+          "volume": 2057493,
+          "industry": "電腦及週邊設備業",
+          "sub_group": "記憶體"
+        },
+        {
+          "code": "6190",
+          "name": "萬泰科",
+          "close": 73.6,
+          "daily_change_pct": 8.24,
+          "volume_multiple": null,
+          "volume": 23028377,
+          "industry": "通信網路業",
+          "sub_group": null
+        },
+        {
+          "code": "8064",
+          "name": "東捷",
+          "close": 79.0,
+          "daily_change_pct": 7.78,
+          "volume_multiple": null,
+          "volume": 1060500,
+          "industry": "光電業",
+          "sub_group": "半導體設備"
+        },
+        {
+          "code": "6147",
+          "name": "頎邦",
+          "close": 139.5,
+          "daily_change_pct": 7.72,
+          "volume_multiple": null,
+          "volume": 18008079,
+          "industry": "半導體業",
+          "sub_group": "封測"
+        },
+        {
+          "code": "1785",
+          "name": "光洋科",
+          "close": 84.3,
+          "daily_change_pct": 7.39,
+          "volume_multiple": null,
+          "volume": 6939812,
+          "industry": "其他電子業",
+          "sub_group": "上游材料"
+        },
+        {
+          "code": "3264",
+          "name": "欣銓",
+          "close": 164.0,
+          "daily_change_pct": 7.19,
+          "volume_multiple": null,
+          "volume": 9907861,
+          "industry": "半導體業",
+          "sub_group": "封測"
+        },
+        {
+          "code": "3707",
+          "name": "漢磊",
+          "close": 49.65,
+          "daily_change_pct": 6.77,
+          "volume_multiple": null,
+          "volume": 2853421,
+          "industry": "半導體業",
+          "sub_group": "晶圓代工"
+        },
+        {
+          "code": "6207",
+          "name": "雷科",
+          "close": 84.2,
+          "daily_change_pct": 6.58,
+          "volume_multiple": null,
+          "volume": 2150682,
+          "industry": "電子零組件業",
+          "sub_group": "半導體設備"
+        },
+        {
+          "code": "6548",
+          "name": "長科*",
+          "close": 62.5,
+          "daily_change_pct": 6.47,
+          "volume_multiple": null,
+          "volume": 2492349,
+          "industry": "半導體業",
+          "sub_group": "上游材料"
+        },
+        {
+          "code": "8086",
+          "name": "宏捷科",
+          "close": 91.2,
+          "daily_change_pct": 6.17,
+          "volume_multiple": null,
+          "volume": 2241942,
+          "industry": "半導體業",
+          "sub_group": "光通訊"
+        },
+        {
+          "code": "3624",
+          "name": "光頡",
+          "close": 98.5,
+          "daily_change_pct": 5.91,
+          "volume_multiple": null,
+          "volume": 5439480,
+          "industry": "電子零組件業",
+          "sub_group": "被動元件"
+        },
+        {
+          "code": "5425",
+          "name": "台半",
+          "close": 69.9,
+          "daily_change_pct": 5.91,
+          "volume_multiple": null,
+          "volume": 2580927,
+          "industry": "半導體業",
+          "sub_group": "分離式半導體"
+        },
+        {
+          "code": "5439",
+          "name": "高技",
+          "close": 135.0,
+          "daily_change_pct": 5.88,
+          "volume_multiple": null,
+          "volume": 1367452,
+          "industry": "電子零組件業",
+          "sub_group": "PCB"
+        },
+        {
+          "code": "5347",
+          "name": "世界",
+          "close": 128.5,
+          "daily_change_pct": 5.76,
+          "volume_multiple": null,
+          "volume": 23822593,
+          "industry": "半導體業",
+          "sub_group": "晶圓代工"
+        },
+        {
+          "code": "5483",
+          "name": "中美晶",
+          "close": 149.0,
+          "daily_change_pct": 5.3,
+          "volume_multiple": null,
+          "volume": 8976718,
+          "industry": "半導體業",
+          "sub_group": "上游材料"
+        },
+        {
+          "code": "5457",
+          "name": "宣德",
+          "close": 31.65,
+          "daily_change_pct": 5.15,
+          "volume_multiple": null,
+          "volume": 14710255,
+          "industry": "電子零組件業",
+          "sub_group": null
+        },
+        {
+          "code": "6134",
+          "name": "萬旭",
+          "close": 25.7,
+          "daily_change_pct": 4.05,
+          "volume_multiple": null,
+          "volume": 1078992,
+          "industry": "電子零組件業",
+          "sub_group": null
+        },
+        {
+          "code": "5351",
+          "name": "鈺創",
+          "close": 94.1,
+          "daily_change_pct": 3.07,
+          "volume_multiple": null,
+          "volume": 14980264,
+          "industry": "半導體業",
+          "sub_group": "記憶體"
+        },
+        {
+          "code": "3260",
+          "name": "威剛",
+          "close": 282.0,
+          "daily_change_pct": 2.36,
+          "volume_multiple": null,
+          "volume": 16765564,
+          "industry": "半導體業",
+          "sub_group": "記憶體"
+        },
+        {
+          "code": "3685",
+          "name": "元創精密",
+          "close": 32.15,
+          "daily_change_pct": 9.73,
+          "volume_multiple": null,
+          "volume": 3769112,
+          "industry": "電機機械",
+          "sub_group": null
+        },
+        {
+          "code": "6596",
+          "name": "寬宏藝術",
+          "close": 102.0,
+          "daily_change_pct": 6.69,
+          "volume_multiple": null,
+          "volume": 1133930,
+          "industry": "文化創意業",
           "sub_group": null
         }
       ]
@@ -109,24 +479,423 @@
     },
     "groups": [
       {
+        "group": "光通訊",
+        "total_in_group": 21,
+        "triggered_count": 14,
+        "stocks": [
+          {
+            "code": "3234",
+            "name": "光環",
+            "daily_change_pct": 10.0
+          },
+          {
+            "code": "3163",
+            "name": "波若威",
+            "daily_change_pct": 9.99
+          },
+          {
+            "code": "3363",
+            "name": "上詮",
+            "daily_change_pct": 9.98
+          },
+          {
+            "code": "6588",
+            "name": "東典光電",
+            "daily_change_pct": 9.96
+          },
+          {
+            "code": "4971",
+            "name": "IET-KY",
+            "daily_change_pct": 9.93
+          },
+          {
+            "code": "3105",
+            "name": "穩懋",
+            "daily_change_pct": 9.9
+          },
+          {
+            "code": "4903",
+            "name": "聯光通",
+            "daily_change_pct": 9.9
+          },
+          {
+            "code": "6530",
+            "name": "創威",
+            "daily_change_pct": 9.9
+          },
+          {
+            "code": "7717",
+            "name": "萊德光電-KY",
+            "daily_change_pct": 9.89
+          },
+          {
+            "code": "4979",
+            "name": "華星光",
+            "daily_change_pct": 9.83
+          },
+          {
+            "code": "4991",
+            "name": "環宇-KY",
+            "daily_change_pct": 9.82
+          },
+          {
+            "code": "3081",
+            "name": "聯亞",
+            "daily_change_pct": 9.68
+          },
+          {
+            "code": "4908",
+            "name": "前鼎",
+            "daily_change_pct": 9.65
+          },
+          {
+            "code": "8086",
+            "name": "宏捷科",
+            "daily_change_pct": 6.17
+          }
+        ]
+      },
+      {
+        "group": "PCB 設備·耗材",
+        "total_in_group": 16,
+        "triggered_count": 9,
+        "stocks": [
+          {
+            "code": "6234",
+            "name": "高僑",
+            "daily_change_pct": 9.99
+          },
+          {
+            "code": "4577",
+            "name": "達航科技",
+            "daily_change_pct": 9.92
+          },
+          {
+            "code": "5498",
+            "name": "凱崴",
+            "daily_change_pct": 9.92
+          },
+          {
+            "code": "8074",
+            "name": "鉅橡",
+            "daily_change_pct": 9.91
+          },
+          {
+            "code": "3455",
+            "name": "由田",
+            "daily_change_pct": 9.88
+          },
+          {
+            "code": "3485",
+            "name": "敘豐",
+            "daily_change_pct": 8.72
+          },
+          {
+            "code": "3580",
+            "name": "友威科",
+            "daily_change_pct": 8.59
+          },
+          {
+            "code": "8027",
+            "name": "鈦昇",
+            "daily_change_pct": 7.44
+          },
+          {
+            "code": "6664",
+            "name": "群翊",
+            "daily_change_pct": 5.44
+          }
+        ]
+      },
+      {
+        "group": "電源／電池／連接",
+        "total_in_group": 16,
+        "triggered_count": 7,
+        "stocks": [
+          {
+            "code": "5309",
+            "name": "系統電",
+            "daily_change_pct": 9.99
+          },
+          {
+            "code": "2466",
+            "name": "冠西電",
+            "daily_change_pct": 9.88
+          },
+          {
+            "code": "4931",
+            "name": "新盛力",
+            "daily_change_pct": 8.39
+          },
+          {
+            "code": "3597",
+            "name": "映興",
+            "daily_change_pct": 7.3
+          },
+          {
+            "code": "3211",
+            "name": "順達",
+            "daily_change_pct": 6.76
+          },
+          {
+            "code": "3357",
+            "name": "臺慶科",
+            "daily_change_pct": 6.54
+          },
+          {
+            "code": "6761",
+            "name": "穩得",
+            "daily_change_pct": 5.42
+          }
+        ]
+      },
+      {
+        "group": "上游材料",
+        "total_in_group": 13,
+        "triggered_count": 5,
+        "stocks": [
+          {
+            "code": "6488",
+            "name": "環球晶",
+            "daily_change_pct": 9.98
+          },
+          {
+            "code": "6182",
+            "name": "合晶",
+            "daily_change_pct": 9.0
+          },
+          {
+            "code": "1785",
+            "name": "光洋科",
+            "daily_change_pct": 7.39
+          },
+          {
+            "code": "6548",
+            "name": "長科*",
+            "daily_change_pct": 6.47
+          },
+          {
+            "code": "5483",
+            "name": "中美晶",
+            "daily_change_pct": 5.3
+          }
+        ]
+      },
+      {
+        "group": "板材上游",
+        "total_in_group": 13,
+        "triggered_count": 5,
+        "stocks": [
+          {
+            "code": "8358",
+            "name": "金居",
+            "daily_change_pct": 9.96
+          },
+          {
+            "code": "5340",
+            "name": "建榮",
+            "daily_change_pct": 9.94
+          },
+          {
+            "code": "5475",
+            "name": "德宏",
+            "daily_change_pct": 9.72
+          },
+          {
+            "code": "1815",
+            "name": "富喬",
+            "daily_change_pct": 9.66
+          },
+          {
+            "code": "4768",
+            "name": "晶呈科技",
+            "daily_change_pct": 6.51
+          }
+        ]
+      },
+      {
+        "group": "被動元件",
+        "total_in_group": 12,
+        "triggered_count": 5,
+        "stocks": [
+          {
+            "code": "8043",
+            "name": "蜜望實",
+            "daily_change_pct": 9.89
+          },
+          {
+            "code": "6173",
+            "name": "信昌電",
+            "daily_change_pct": 9.76
+          },
+          {
+            "code": "8042",
+            "name": "金山電",
+            "daily_change_pct": 9.68
+          },
+          {
+            "code": "4760",
+            "name": "勤凱",
+            "daily_change_pct": 7.26
+          },
+          {
+            "code": "3624",
+            "name": "光頡",
+            "daily_change_pct": 5.91
+          }
+        ]
+      },
+      {
+        "group": "資訊服務",
+        "total_in_group": 11,
+        "triggered_count": 5,
+        "stocks": [
+          {
+            "code": "6697",
+            "name": "東捷資訊",
+            "daily_change_pct": 8.22
+          },
+          {
+            "code": "6690",
+            "name": "安碁資訊",
+            "daily_change_pct": 7.81
+          },
+          {
+            "code": "8272",
+            "name": "全景軟體",
+            "daily_change_pct": 6.62
+          },
+          {
+            "code": "6925",
+            "name": "意藍",
+            "daily_change_pct": 6.33
+          },
+          {
+            "code": "6148",
+            "name": "驊宏資",
+            "daily_change_pct": 6.24
+          }
+        ]
+      },
+      {
+        "group": "半導體設備",
+        "total_in_group": 7,
+        "triggered_count": 4,
+        "stocks": [
+          {
+            "code": "7734",
+            "name": "印能科技",
+            "daily_change_pct": 9.93
+          },
+          {
+            "code": "7828",
+            "name": "創新服務",
+            "daily_change_pct": 9.84
+          },
+          {
+            "code": "8064",
+            "name": "東捷",
+            "daily_change_pct": 7.78
+          },
+          {
+            "code": "6207",
+            "name": "雷科",
+            "daily_change_pct": 6.58
+          }
+        ]
+      },
+      {
+        "group": "測試介面",
+        "total_in_group": 4,
+        "triggered_count": 3,
+        "stocks": [
+          {
+            "code": "6223",
+            "name": "旺矽",
+            "daily_change_pct": 9.92
+          },
+          {
+            "code": "6683",
+            "name": "雍智科技",
+            "daily_change_pct": 9.9
+          },
+          {
+            "code": "6217",
+            "name": "中探針",
+            "daily_change_pct": 9.53
+          }
+        ]
+      },
+      {
         "group": "石英元件·頻率控制元件",
         "total_in_group": 5,
         "triggered_count": 3,
         "stocks": [
           {
-            "code": "8289",
-            "name": "泰藝",
+            "code": "8182",
+            "name": "加高",
             "daily_change_pct": 10.0
           },
           {
             "code": "3221",
             "name": "台嘉碩",
-            "daily_change_pct": 9.92
+            "daily_change_pct": 10.0
           },
           {
-            "code": "8182",
-            "name": "加高",
-            "daily_change_pct": 7.51
+            "code": "8289",
+            "name": "泰藝",
+            "daily_change_pct": 9.89
+          }
+        ]
+      },
+      {
+        "group": "晶圓代工",
+        "total_in_group": 4,
+        "triggered_count": 2,
+        "stocks": [
+          {
+            "code": "3707",
+            "name": "漢磊",
+            "daily_change_pct": 6.77
+          },
+          {
+            "code": "5347",
+            "name": "世界",
+            "daily_change_pct": 5.76
+          }
+        ]
+      },
+      {
+        "group": "檢測分析",
+        "total_in_group": 5,
+        "triggered_count": 2,
+        "stocks": [
+          {
+            "code": "3265",
+            "name": "台星科",
+            "daily_change_pct": 9.36
+          },
+          {
+            "code": "3289",
+            "name": "宜特",
+            "daily_change_pct": 5.56
+          }
+        ]
+      },
+      {
+        "group": "分離式半導體",
+        "total_in_group": 4,
+        "triggered_count": 2,
+        "stocks": [
+          {
+            "code": "5425",
+            "name": "台半",
+            "daily_change_pct": 5.91
+          },
+          {
+            "code": "3675",
+            "name": "德微",
+            "daily_change_pct": 5.77
           }
         ]
       },
@@ -143,7 +912,7 @@
           {
             "code": "3491",
             "name": "昇達科",
-            "daily_change_pct": 7.25
+            "daily_change_pct": 9.8
           }
         ]
       }
