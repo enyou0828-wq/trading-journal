@@ -1953,10 +1953,14 @@ const db = getFirestore(fbApp);
     let navLabels = '';
     if (startDate) {
       const lastI = points.length - 1;
+      let lastLabelX = -Infinity;
       points.forEach((p, i) => {
         const k = Math.round((p.binTs - binStart) / binMs);
         if (!(i === 0 || i === lastI || tickBins.has(k))) return;
         const px = x(p.binTs), py = y(p.value);
+        // 太靠近最新一點或前一個標籤就略過，避免文字重疊
+        if (i !== lastI && (x(points[lastI].binTs) - px < 60 || px - lastLabelX < 60)) return;
+        lastLabelX = px;
         const ly = py - 9 < PAD.top + 10 ? py + 16 : py - 9;
         const anchorX = i === 0 ? 'start' : (i === lastI ? 'end' : 'middle');
         navLabels += `<text x="${px.toFixed(1)}" y="${ly.toFixed(1)}" text-anchor="${anchorX}" font-size="10" font-weight="${i === lastI ? 700 : 500}" fill="var(--series-1)" stroke="var(--surface-1)" stroke-width="3" paint-order="stroke">${fmtNav(navOf(p))}</text>`;
