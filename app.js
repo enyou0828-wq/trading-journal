@@ -1919,6 +1919,7 @@ const db = getFirestore(fbApp);
     // 而不是用連續時間軸算出的位置（否則會跟合併後的資料點對不上）。
     // 自動涵蓋資料範圍內的每一個月，之後月份增加會自動延伸，不需要手動調整。
     let monthTicks = '';
+    const tickBins = new Set();
     {
       const startD = new Date(tMin);
       const cursor = new Date(startD.getFullYear(), startD.getMonth(), 1);
@@ -1931,6 +1932,7 @@ const db = getFirestore(fbApp);
           const point = bins.get(idx) || otcBinsByIdx.get(idx) || twiBinsByIdx.get(idx); // 個人紀錄沒有該區間資料時，改用對照指數的資料點定位
           if (!point || usedBins.has(idx)) return; // 該 6 天區間內兩邊都沒有資料，或已被同月另一個標記用掉，就不標示
           usedBins.add(idx);
+          tickBins.add(idx);
           // 用 idx 直接算區間時間，不要用 point.binTs——bins（個人資料）裡存的物件沒有 binTs 這個欄位
           // （binTs 是後面組 points 陣列時才另外加上去的，bins 本身沒有），point.binTs 會是 undefined，
           // 算出來的 x 座標就是 NaN，全部標籤都疊到 (0,0) 附近，看起來像擠在左下角。
@@ -1944,6 +1946,22 @@ const db = getFirestore(fbApp);
     }
 
     const dots = points.map((p, i) => `<circle class="ec-dot" data-i="${i}" cx="${x(p.binTs).toFixed(1)}" cy="${y(p.value).toFixed(1)}" r="3" fill="var(--series-1)" stroke="var(--surface-1)" stroke-width="1.5" style="cursor:pointer"/>`).join('');
+
+    // 當時淨值：以 EQUITY_CURVE_CAPITAL 為起點，加上累計已實現損益（只在有 startDate 的報酬累計曲線顯示）
+    const navOf = (p) => EQUITY_CURVE_CAPITAL * (1 + p.value / 100);
+    const fmtNav = (v) => `${(v / 10000).toFixed(1)}萬`;
+    let navLabels = '';
+    if (startDate) {
+      const lastI = points.length - 1;
+      points.forEach((p, i) => {
+        const k = Math.round((p.binTs - binStart) / binMs);
+        if (!(i === 0 || i === lastI || tickBins.has(k))) return;
+        const px = x(p.binTs), py = y(p.value);
+        const ly = py - 9 < PAD.top + 10 ? py + 16 : py - 9;
+        const anchorX = i === 0 ? 'start' : (i === lastI ? 'end' : 'middle');
+        navLabels += `<text x="${px.toFixed(1)}" y="${ly.toFixed(1)}" text-anchor="${anchorX}" font-size="10" font-weight="${i === lastI ? 700 : 500}" fill="var(--series-1)" stroke="var(--surface-1)" stroke-width="3" paint-order="stroke">${fmtNav(navOf(p))}</text>`;
+      });
+    }
 
     const otcLinePath = otcSeries.map((p, i) => `${i === 0 ? 'M' : 'L'} ${x(p.binTs).toFixed(1)} ${y(p.value).toFixed(1)}`).join(' ');
     const otcDots = otcSeries.map((p, i) => `<circle class="otc-dot" data-i="${i}" cx="${x(p.binTs).toFixed(1)}" cy="${y(p.value).toFixed(1)}" r="2.5" fill="var(--series-3)" stroke="var(--surface-1)" stroke-width="1.5" style="cursor:pointer"/>`).join('');
@@ -1969,6 +1987,7 @@ const db = getFirestore(fbApp);
         ${twiLinePath ? `<path d="${twiLinePath}" fill="none" stroke="var(--series-2)" stroke-width="2" stroke-dasharray="2,3" stroke-linejoin="round" stroke-linecap="round"/>` : ''}
         <path d="${linePath}" fill="none" stroke="var(--series-1)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
         ${dots}
+        ${navLabels}
         ${otcDots}
         ${twiDots}
         ${axisLabels}
@@ -1985,8 +2004,8 @@ const db = getFirestore(fbApp);
         const i = +dot.dataset.i;
         const p = points[i];
         tooltip.innerHTML = p.isAnchor
-          ? `<div class="tt-title">${p.date}</div><div>起點 0%</div>`
-          : `<div class="tt-title">${p.date}${p.count > 1 ? `（近 ${BIN_DAYS} 天內 ${p.count} 筆）` : ''}</div><div>最新一筆：${p.symbol}</div><div>累計 ${fmtPct(p.value, 2)}</div>`;
+          ? `<div class="tt-title">${p.date}</div><div>起點 0%</div><div>淨值 ${EQUITY_CURVE_CAPITAL.toLocaleString()} 元</div>`
+          : `<div class="tt-title">${p.date}${p.count > 1 ? `（近 ${BIN_DAYS} 天內 ${p.count} 筆）` : ''}</div><div>最新一筆：${p.symbol}</div><div>累計 ${fmtPct(p.value, 2)}</div>${startDate ? `<div>當時淨值 ${Math.round(navOf(p)).toLocaleString()} 元</div>` : ''}`;
         tooltip.style.opacity = '1';
         dot.setAttribute('r', '5');
       });
