@@ -1,9 +1,9 @@
 {
-  "scan_date": "2026-12-18",
+  "scan_date": "2026-12-21",
   "twse_date": "2026-12-18",
-  "tpex_date": "2026-12-18",
-  "markets_in_sync": true,
-  "generated_at": "2026-12-18T14:17:33.560171+00:00",
+  "tpex_date": "2026-12-21",
+  "markets_in_sync": false,
+  "generated_at": "2026-12-21T17:06:13.783796+00:00",
   "sets": [
     {
       "key": "fast",
@@ -14,46 +14,56 @@
         "min_daily_change_pct": 5.0
       },
       "warmup": true,
-      "signal_count": 48,
+      "signal_count": 43,
       "signals": [
         {
           "code": "5403",
           "name": "中菲",
-          "close": 101.0,
-          "daily_change_pct": 9.66,
-          "volume_multiple": 20.74,
-          "volume": 1615258,
+          "close": 109.5,
+          "daily_change_pct": 8.42,
+          "volume_multiple": 17.93,
+          "volume": 2767391,
+          "industry": "資訊服務業",
+          "sub_group": null
+        },
+        {
+          "code": "7819",
+          "name": "精誠金融",
+          "close": 48.75,
+          "daily_change_pct": 7.5,
+          "volume_multiple": 11.85,
+          "volume": 2738936,
           "industry": "資訊服務業",
           "sub_group": null
         },
         {
           "code": "8050",
           "name": "廣積",
-          "close": 64.9,
-          "daily_change_pct": 9.81,
-          "volume_multiple": 11.75,
-          "volume": 15036680,
+          "close": 69.6,
+          "daily_change_pct": 7.24,
+          "volume_multiple": 11.07,
+          "volume": 21746202,
           "industry": "電腦及週邊設備業",
           "sub_group": null
         },
         {
-          "code": "8071",
-          "name": "能率網通",
-          "close": 17.9,
-          "daily_change_pct": 6.55,
-          "volume_multiple": 7.32,
-          "volume": 2997184,
-          "industry": "電子零組件業",
+          "code": "8234",
+          "name": "新漢",
+          "close": 82.8,
+          "daily_change_pct": 5.61,
+          "volume_multiple": 9.5,
+          "volume": 31246685,
+          "industry": "電腦及週邊設備業",
           "sub_group": null
         },
         {
-          "code": "6907",
-          "name": "雅特力-KY",
-          "close": 117.0,
-          "daily_change_pct": 9.86,
-          "volume_multiple": 7.2,
-          "volume": 2843055,
-          "industry": "半導體業",
+          "code": "3558",
+          "name": "神準",
+          "close": 119.0,
+          "daily_change_pct": 9.68,
+          "volume_multiple": 8.08,
+          "volume": 1336903,
+          "industry": "通信網路業",
           "sub_group": null
         },
         {
@@ -64,26 +74,6 @@
           "volume_multiple": 6.54,
           "volume": 4342062,
           "industry": "電腦及週邊設備業",
-          "sub_group": null
-        },
-        {
-          "code": "8076",
-          "name": "伍豐",
-          "close": 19.25,
-          "daily_change_pct": 10.0,
-          "volume_multiple": 6.27,
-          "volume": 2721855,
-          "industry": "電腦及週邊設備業",
-          "sub_group": null
-        },
-        {
-          "code": "5392",
-          "name": "能率",
-          "close": 36.75,
-          "daily_change_pct": 9.7,
-          "volume_multiple": 6.26,
-          "volume": 10353068,
-          "industry": "光電業",
           "sub_group": null
         },
         {
@@ -117,6 +107,16 @@
           "sub_group": null
         },
         {
+          "code": "6263",
+          "name": "普萊德",
+          "close": 198.5,
+          "daily_change_pct": 9.97,
+          "volume_multiple": 5.01,
+          "volume": 3571457,
+          "industry": "通信網路業",
+          "sub_group": null
+        },
+        {
           "code": "3022",
           "name": "威強電",
           "close": 92.6,
@@ -124,6 +124,16 @@
           "volume_multiple": 4.56,
           "volume": 8112759,
           "industry": "電腦及週邊設備業",
+          "sub_group": null
+        },
+        {
+          "code": "3227",
+          "name": "原相",
+          "close": 208.0,
+          "daily_change_pct": 8.9,
+          "volume_multiple": 4.52,
+          "volume": 4719613,
+          "industry": "半導體業",
           "sub_group": null
         },
         {
@@ -147,16 +157,6 @@
           "sub_group": null
         },
         {
-          "code": "3088",
-          "name": "艾訊",
-          "close": 117.5,
-          "daily_change_pct": 8.29,
-          "volume_multiple": 4.04,
-          "volume": 1933377,
-          "industry": "電腦及週邊設備業",
-          "sub_group": null
-        },
-        {
           "code": "4585",
           "name": "達明",
           "close": 256.0,
@@ -164,16 +164,6 @@
           "volume_multiple": 3.89,
           "volume": 1159144,
           "industry": "其他電子業",
-          "sub_group": null
-        },
-        {
-          "code": "3147",
-          "name": "大綜",
-          "close": 396.5,
-          "daily_change_pct": 9.99,
-          "volume_multiple": 3.61,
-          "volume": 5134247,
-          "industry": "資訊服務業",
           "sub_group": null
         },
         {
@@ -197,6 +187,16 @@
           "sub_group": "工業電腦"
         },
         {
+          "code": "6874",
+          "name": "倍力",
+          "close": 92.0,
+          "daily_change_pct": 7.6,
+          "volume_multiple": 3.12,
+          "volume": 2152481,
+          "industry": "資訊服務業",
+          "sub_group": null
+        },
+        {
           "code": "2464",
           "name": "盟立",
           "close": 198.5,
@@ -207,24 +207,14 @@
           "sub_group": "自動化／機械"
         },
         {
-          "code": "8234",
-          "name": "新漢",
-          "close": 78.4,
-          "daily_change_pct": 9.96,
-          "volume_multiple": 2.96,
-          "volume": 8580613,
-          "industry": "電腦及週邊設備業",
-          "sub_group": null
-        },
-        {
-          "code": "6241",
-          "name": "鑫永洋",
-          "close": 27.5,
-          "daily_change_pct": 8.27,
-          "volume_multiple": 2.84,
-          "volume": 1615011,
-          "industry": "通信網路業",
-          "sub_group": null
+          "code": "6752",
+          "name": "叡揚",
+          "close": 134.0,
+          "daily_change_pct": 9.84,
+          "volume_multiple": 2.74,
+          "volume": 2353174,
+          "industry": "資訊服務業",
+          "sub_group": "資訊服務"
         },
         {
           "code": "6166",
@@ -237,14 +227,14 @@
           "sub_group": null
         },
         {
-          "code": "4577",
-          "name": "達航科技",
-          "close": 106.0,
-          "daily_change_pct": 9.5,
-          "volume_multiple": 2.61,
-          "volume": 2039147,
-          "industry": "其他電子業",
-          "sub_group": "PCB 設備·耗材"
+          "code": "5212",
+          "name": "凌網",
+          "close": 64.0,
+          "daily_change_pct": 9.97,
+          "volume_multiple": 2.43,
+          "volume": 1055059,
+          "industry": "資訊服務業",
+          "sub_group": null
         },
         {
           "code": "2352",
@@ -257,13 +247,13 @@
           "sub_group": null
         },
         {
-          "code": "4430",
-          "name": "耀億",
-          "close": 25.3,
-          "daily_change_pct": 10.0,
-          "volume_multiple": 21.02,
-          "volume": 1338574,
-          "industry": "其他業",
+          "code": "6163",
+          "name": "華電網",
+          "close": 44.3,
+          "daily_change_pct": 8.85,
+          "volume_multiple": 2.04,
+          "volume": 11959317,
+          "industry": "資訊服務業",
           "sub_group": null
         },
         {
@@ -283,36 +273,6 @@
           "daily_change_pct": 9.84,
           "volume_multiple": 8.28,
           "volume": 3018043,
-          "industry": "電機機械",
-          "sub_group": null
-        },
-        {
-          "code": "5508",
-          "name": "永信建",
-          "close": 49.0,
-          "daily_change_pct": 6.41,
-          "volume_multiple": 8.21,
-          "volume": 1727733,
-          "industry": "建材營造業",
-          "sub_group": null
-        },
-        {
-          "code": "4510",
-          "name": "高鋒",
-          "close": 42.35,
-          "daily_change_pct": 9.43,
-          "volume_multiple": 7.86,
-          "volume": 7924852,
-          "industry": "電機機械",
-          "sub_group": null
-        },
-        {
-          "code": "4561",
-          "name": "健椿",
-          "close": 49.3,
-          "daily_change_pct": 9.92,
-          "volume_multiple": 7.3,
-          "volume": 4053219,
           "industry": "電機機械",
           "sub_group": null
         },
@@ -365,16 +325,6 @@
           "volume": 11542559,
           "industry": "電機機械",
           "sub_group": "自動化／機械"
-        },
-        {
-          "code": "7777",
-          "name": "能率亞洲",
-          "close": 30.75,
-          "daily_change_pct": 8.27,
-          "volume_multiple": 5.01,
-          "volume": 7665028,
-          "industry": "其他業",
-          "sub_group": null
         },
         {
           "code": "2233",
@@ -508,16 +458,16 @@
         "min_avg_slope_pct": 3.0
       },
       "warmup": true,
-      "signal_count": 70,
+      "signal_count": 71,
       "signals": [
         {
-          "code": "3147",
-          "name": "大綜",
-          "close": 396.5,
-          "daily_change_pct": 9.99,
+          "code": "6245",
+          "name": "立端",
+          "close": 154.0,
+          "daily_change_pct": 10.0,
           "volume_multiple": null,
-          "volume": 5134247,
-          "industry": "資訊服務業",
+          "volume": 2015834,
+          "industry": "通信網路業",
           "sub_group": null
         },
         {
@@ -531,22 +481,32 @@
           "sub_group": null
         },
         {
+          "code": "5212",
+          "name": "凌網",
+          "close": 64.0,
+          "daily_change_pct": 9.97,
+          "volume_multiple": null,
+          "volume": 1055059,
+          "industry": "資訊服務業",
+          "sub_group": null
+        },
+        {
+          "code": "6263",
+          "name": "普萊德",
+          "close": 198.5,
+          "daily_change_pct": 9.97,
+          "volume_multiple": null,
+          "volume": 3571457,
+          "industry": "通信網路業",
+          "sub_group": null
+        },
+        {
           "code": "6166",
           "name": "凌華",
           "close": 127.0,
           "daily_change_pct": 9.96,
           "volume_multiple": null,
           "volume": 5283232,
-          "industry": "電腦及週邊設備業",
-          "sub_group": null
-        },
-        {
-          "code": "8234",
-          "name": "新漢",
-          "close": 78.4,
-          "daily_change_pct": 9.96,
-          "volume_multiple": null,
-          "volume": 8580613,
           "industry": "電腦及週邊設備業",
           "sub_group": null
         },
@@ -571,22 +531,32 @@
           "sub_group": "工業電腦"
         },
         {
+          "code": "3564",
+          "name": "其陽",
+          "close": 69.9,
+          "daily_change_pct": 9.91,
+          "volume_multiple": null,
+          "volume": 2121362,
+          "industry": "通信網路業",
+          "sub_group": null
+        },
+        {
+          "code": "6697",
+          "name": "東捷資訊",
+          "close": 74.3,
+          "daily_change_pct": 9.91,
+          "volume_multiple": null,
+          "volume": 4222906,
+          "industry": "資訊服務業",
+          "sub_group": "資訊服務"
+        },
+        {
           "code": "5258",
           "name": "虹堡",
           "close": 56.9,
           "daily_change_pct": 9.85,
           "volume_multiple": null,
           "volume": 4342062,
-          "industry": "電腦及週邊設備業",
-          "sub_group": null
-        },
-        {
-          "code": "8050",
-          "name": "廣積",
-          "close": 64.9,
-          "daily_change_pct": 9.81,
-          "volume_multiple": null,
-          "volume": 15036680,
           "industry": "電腦及週邊設備業",
           "sub_group": null
         },
@@ -601,53 +571,53 @@
           "sub_group": null
         },
         {
-          "code": "5392",
-          "name": "能率",
-          "close": 36.75,
-          "daily_change_pct": 9.7,
+          "code": "3558",
+          "name": "神準",
+          "close": 119.0,
+          "daily_change_pct": 9.68,
           "volume_multiple": null,
-          "volume": 10353068,
-          "industry": "光電業",
+          "volume": 1336903,
+          "industry": "通信網路業",
+          "sub_group": null
+        },
+        {
+          "code": "6163",
+          "name": "華電網",
+          "close": 44.3,
+          "daily_change_pct": 8.85,
+          "volume_multiple": null,
+          "volume": 11959317,
+          "industry": "資訊服務業",
           "sub_group": null
         },
         {
           "code": "5403",
           "name": "中菲",
-          "close": 101.0,
-          "daily_change_pct": 9.66,
+          "close": 109.5,
+          "daily_change_pct": 8.42,
           "volume_multiple": null,
-          "volume": 1615258,
+          "volume": 2767391,
           "industry": "資訊服務業",
           "sub_group": null
         },
         {
-          "code": "6245",
-          "name": "立端",
-          "close": 140.0,
-          "daily_change_pct": 9.38,
+          "code": "7819",
+          "name": "精誠金融",
+          "close": 48.75,
+          "daily_change_pct": 7.5,
           "volume_multiple": null,
-          "volume": 6018508,
-          "industry": "通信網路業",
+          "volume": 2738936,
+          "industry": "資訊服務業",
           "sub_group": null
         },
         {
-          "code": "6241",
-          "name": "鑫永洋",
-          "close": 27.5,
-          "daily_change_pct": 8.27,
+          "code": "8050",
+          "name": "廣積",
+          "close": 69.6,
+          "daily_change_pct": 7.24,
           "volume_multiple": null,
-          "volume": 1615011,
-          "industry": "通信網路業",
-          "sub_group": null
-        },
-        {
-          "code": "8071",
-          "name": "能率網通",
-          "close": 17.9,
-          "daily_change_pct": 6.55,
-          "volume_multiple": null,
-          "volume": 2997184,
-          "industry": "電子零組件業",
+          "volume": 21746202,
+          "industry": "電腦及週邊設備業",
           "sub_group": null
         },
         {
@@ -657,6 +627,16 @@
           "daily_change_pct": 6.07,
           "volume_multiple": null,
           "volume": 8112759,
+          "industry": "電腦及週邊設備業",
+          "sub_group": null
+        },
+        {
+          "code": "8234",
+          "name": "新漢",
+          "close": 82.8,
+          "daily_change_pct": 5.61,
+          "volume_multiple": null,
+          "volume": 31246685,
           "industry": "電腦及週邊設備業",
           "sub_group": null
         },
@@ -671,24 +651,24 @@
           "sub_group": null
         },
         {
-          "code": "6231",
-          "name": "系微",
-          "close": 250.0,
-          "daily_change_pct": 4.6,
+          "code": "5490",
+          "name": "同亨",
+          "close": 53.0,
+          "daily_change_pct": 4.95,
           "volume_multiple": null,
-          "volume": 3482191,
-          "industry": "資訊服務業",
+          "volume": 17339317,
+          "industry": "電腦及週邊設備業",
           "sub_group": null
         },
         {
-          "code": "5490",
-          "name": "同亨",
-          "close": 50.5,
-          "daily_change_pct": 4.34,
+          "code": "3221",
+          "name": "台嘉碩",
+          "close": 40.4,
+          "daily_change_pct": 4.8,
           "volume_multiple": null,
-          "volume": 4564604,
-          "industry": "電腦及週邊設備業",
-          "sub_group": null
+          "volume": 1859690,
+          "industry": "通信網路業",
+          "sub_group": "石英元件·頻率控制元件"
         },
         {
           "code": "3036",
@@ -701,32 +681,42 @@
           "sub_group": null
         },
         {
+          "code": "6231",
+          "name": "系微",
+          "close": 260.5,
+          "daily_change_pct": 4.2,
+          "volume_multiple": null,
+          "volume": 2399398,
+          "industry": "資訊服務業",
+          "sub_group": null
+        },
+        {
+          "code": "6241",
+          "name": "鑫永洋",
+          "close": 28.6,
+          "daily_change_pct": 4.0,
+          "volume_multiple": null,
+          "volume": 1513720,
+          "industry": "通信網路業",
+          "sub_group": null
+        },
+        {
+          "code": "3260",
+          "name": "威剛",
+          "close": 329.5,
+          "daily_change_pct": 3.62,
+          "volume_multiple": null,
+          "volume": 15612919,
+          "industry": "半導體業",
+          "sub_group": "記憶體"
+        },
+        {
           "code": "6579",
           "name": "研揚",
           "close": 158.5,
           "daily_change_pct": 3.59,
           "volume_multiple": null,
           "volume": 1596540,
-          "industry": "電腦及週邊設備業",
-          "sub_group": null
-        },
-        {
-          "code": "3594",
-          "name": "磐儀",
-          "close": 50.8,
-          "daily_change_pct": 3.04,
-          "volume_multiple": null,
-          "volume": 7326002,
-          "industry": "電腦及週邊設備業",
-          "sub_group": null
-        },
-        {
-          "code": "3479",
-          "name": "安勤",
-          "close": 112.5,
-          "daily_change_pct": 2.74,
-          "volume_multiple": null,
-          "volume": 1215544,
           "industry": "電腦及週邊設備業",
           "sub_group": null
         },
@@ -801,6 +791,16 @@
           "sub_group": "系統／伺服器"
         },
         {
+          "code": "3088",
+          "name": "艾訊",
+          "close": 120.0,
+          "daily_change_pct": 2.13,
+          "volume_multiple": null,
+          "volume": 2676272,
+          "industry": "電腦及週邊設備業",
+          "sub_group": null
+        },
+        {
           "code": "3059",
           "name": "華晶科",
           "close": 38.05,
@@ -811,16 +811,6 @@
           "sub_group": null
         },
         {
-          "code": "3260",
-          "name": "威剛",
-          "close": 318.0,
-          "daily_change_pct": 1.6,
-          "volume_multiple": null,
-          "volume": 18127884,
-          "industry": "半導體業",
-          "sub_group": "記憶體"
-        },
-        {
           "code": "3029",
           "name": "零壹",
           "close": 161.5,
@@ -829,6 +819,16 @@
           "volume": 19186301,
           "industry": "資訊服務業",
           "sub_group": "資訊服務"
+        },
+        {
+          "code": "3594",
+          "name": "磐儀",
+          "close": 51.2,
+          "daily_change_pct": 0.79,
+          "volume_multiple": null,
+          "volume": 3242899,
+          "industry": "電腦及週邊設備業",
+          "sub_group": null
         },
         {
           "code": "2345",
@@ -849,26 +849,6 @@
           "volume": 14107083,
           "industry": "半導體業",
           "sub_group": "IP／ASIC"
-        },
-        {
-          "code": "6121",
-          "name": "新普",
-          "close": 304.0,
-          "daily_change_pct": 0.0,
-          "volume_multiple": null,
-          "volume": 1583658,
-          "industry": "電腦及週邊設備業",
-          "sub_group": null
-        },
-        {
-          "code": "8088",
-          "name": "品安",
-          "close": 38.6,
-          "daily_change_pct": 0.0,
-          "volume_multiple": null,
-          "volume": 7034500,
-          "industry": "半導體業",
-          "sub_group": null
         },
         {
           "code": "6285",
@@ -911,6 +891,16 @@
           "sub_group": "記憶體"
         },
         {
+          "code": "3147",
+          "name": "大綜",
+          "close": 390.0,
+          "daily_change_pct": -1.64,
+          "volume_multiple": null,
+          "volume": 4872670,
+          "industry": "資訊服務業",
+          "sub_group": null
+        },
+        {
           "code": "2314",
           "name": "台揚",
           "close": 2.1,
@@ -931,43 +921,23 @@
           "sub_group": "IC設計"
         },
         {
-          "code": "7767",
-          "name": "仁大資訊",
-          "close": 92.9,
-          "daily_change_pct": -7.1,
+          "code": "5392",
+          "name": "能率",
+          "close": 34.9,
+          "daily_change_pct": -5.03,
           "volume_multiple": null,
-          "volume": 13333344,
-          "industry": "資訊服務業",
+          "volume": 5722494,
+          "industry": "光電業",
           "sub_group": null
         },
         {
-          "code": "6708",
-          "name": "天擎",
-          "close": 55.7,
-          "daily_change_pct": -8.69,
+          "code": "8071",
+          "name": "能率網通",
+          "close": 16.7,
+          "daily_change_pct": -6.7,
           "volume_multiple": null,
-          "volume": 1739794,
-          "industry": "半導體業",
-          "sub_group": null
-        },
-        {
-          "code": "4430",
-          "name": "耀億",
-          "close": 25.3,
-          "daily_change_pct": 10.0,
-          "volume_multiple": null,
-          "volume": 1338574,
-          "industry": "其他業",
-          "sub_group": null
-        },
-        {
-          "code": "4561",
-          "name": "健椿",
-          "close": 49.3,
-          "daily_change_pct": 9.92,
-          "volume_multiple": null,
-          "volume": 4053219,
-          "industry": "電機機械",
+          "volume": 1563632,
+          "industry": "電子零組件業",
           "sub_group": null
         },
         {
@@ -979,6 +949,16 @@
           "volume": 7074032,
           "industry": "電機機械",
           "sub_group": "自動化／機械"
+        },
+        {
+          "code": "6690",
+          "name": "安碁資訊",
+          "close": 366.0,
+          "daily_change_pct": 9.91,
+          "volume_multiple": null,
+          "volume": 5236425,
+          "industry": "數位雲端",
+          "sub_group": "資訊服務"
         },
         {
           "code": "8374",
@@ -1001,23 +981,13 @@
           "sub_group": null
         },
         {
-          "code": "4510",
-          "name": "高鋒",
-          "close": 42.35,
-          "daily_change_pct": 9.43,
+          "code": "7714",
+          "name": "創泓科技",
+          "close": 235.0,
+          "daily_change_pct": 9.81,
           "volume_multiple": null,
-          "volume": 7924852,
-          "industry": "電機機械",
-          "sub_group": null
-        },
-        {
-          "code": "7777",
-          "name": "能率亞洲",
-          "close": 30.75,
-          "daily_change_pct": 8.27,
-          "volume_multiple": null,
-          "volume": 7665028,
-          "industry": "其他業",
+          "volume": 3600775,
+          "industry": "數位雲端",
           "sub_group": null
         },
         {
@@ -1081,23 +1051,13 @@
           "sub_group": null
         },
         {
-          "code": "4174",
-          "name": "浩鼎",
-          "close": 114.5,
-          "daily_change_pct": 3.15,
+          "code": "4744",
+          "name": "皇將",
+          "close": 32.9,
+          "daily_change_pct": 2.97,
           "volume_multiple": null,
-          "volume": 1211383,
+          "volume": 1114386,
           "industry": "生技醫療業",
-          "sub_group": null
-        },
-        {
-          "code": "1591",
-          "name": "駿吉-KY",
-          "close": 53.3,
-          "daily_change_pct": 3.09,
-          "volume_multiple": null,
-          "volume": 1925925,
-          "industry": "電機機械",
           "sub_group": null
         },
         {
@@ -1107,16 +1067,6 @@
           "daily_change_pct": 2.31,
           "volume_multiple": null,
           "volume": 3408991,
-          "industry": "生技醫療業",
-          "sub_group": null
-        },
-        {
-          "code": "4743",
-          "name": "合一",
-          "close": 46.35,
-          "daily_change_pct": 2.09,
-          "volume_multiple": null,
-          "volume": 3617093,
           "industry": "生技醫療業",
           "sub_group": null
         },
@@ -1139,16 +1089,6 @@
           "volume": 14293653,
           "industry": "數位雲端",
           "sub_group": "資訊服務"
-        },
-        {
-          "code": "4541",
-          "name": "晟田",
-          "close": 53.9,
-          "daily_change_pct": 1.7,
-          "volume_multiple": null,
-          "volume": 2588760,
-          "industry": "其他業",
-          "sub_group": null
         },
         {
           "code": "4155",
@@ -1181,6 +1121,26 @@
           "sub_group": null
         },
         {
+          "code": "4430",
+          "name": "耀億",
+          "close": 25.05,
+          "daily_change_pct": -0.99,
+          "volume_multiple": null,
+          "volume": 1207779,
+          "industry": "其他業",
+          "sub_group": null
+        },
+        {
+          "code": "4561",
+          "name": "健椿",
+          "close": 48.6,
+          "daily_change_pct": -1.42,
+          "volume_multiple": null,
+          "volume": 5239201,
+          "industry": "電機機械",
+          "sub_group": null
+        },
+        {
           "code": "6472",
           "name": "保瑞",
           "close": 333.0,
@@ -1201,13 +1161,13 @@
           "sub_group": null
         },
         {
-          "code": "5011",
-          "name": "久陽",
-          "close": 19.6,
-          "daily_change_pct": -5.77,
+          "code": "4510",
+          "name": "高鋒",
+          "close": 40.05,
+          "daily_change_pct": -5.43,
           "volume_multiple": null,
-          "volume": 1136079,
-          "industry": "鋼鐵工業",
+          "volume": 2969896,
+          "industry": "電機機械",
           "sub_group": null
         }
       ]
@@ -1266,6 +1226,33 @@
         ]
       },
       {
+        "group": "資訊服務",
+        "total_in_group": 11,
+        "triggered_count": 4,
+        "stocks": [
+          {
+            "code": "8272",
+            "name": "全景軟體",
+            "daily_change_pct": 9.94
+          },
+          {
+            "code": "6697",
+            "name": "東捷資訊",
+            "daily_change_pct": 9.91
+          },
+          {
+            "code": "6690",
+            "name": "安碁資訊",
+            "daily_change_pct": 9.91
+          },
+          {
+            "code": "6752",
+            "name": "叡揚",
+            "daily_change_pct": 9.84
+          }
+        ]
+      },
+      {
         "group": "工業電腦",
         "total_in_group": 2,
         "triggered_count": 2,
@@ -1279,6 +1266,23 @@
             "code": "6414",
             "name": "樺漢",
             "daily_change_pct": 8.59
+          }
+        ]
+      },
+      {
+        "group": "分離式半導體",
+        "total_in_group": 4,
+        "triggered_count": 2,
+        "stocks": [
+          {
+            "code": "3675",
+            "name": "德微",
+            "daily_change_pct": 7.85
+          },
+          {
+            "code": "5425",
+            "name": "台半",
+            "daily_change_pct": 7.53
           }
         ]
       }
